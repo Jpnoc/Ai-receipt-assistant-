@@ -5,7 +5,7 @@ const CONFIG = {
   API_URL: '',
   // Shared key that the API checks (the same value as the APP_KEY secret on the Worker).
   APP_KEY: '',
-  PRIVACY_URL: 'https://jpnoc.github.io/void-shards/receiptwise/privacy-policy.html',
+  PRIVACY_URL: 'https://jpnoc.github.io/Ai-receipt-assistant-/privacy-policy.html',
   VERSION: '1.0',
   CURRENCIES: ['USD', 'EUR', 'GBP', 'CAD', 'AUD', 'NZD', 'INR', 'MXN', 'BRL', 'ZAR', 'SGD', 'JPY'],
   CATEGORIES: [
